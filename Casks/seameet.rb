@@ -4,14 +4,14 @@
 # artifacts. Do not hand-edit. The #{version} tokens are Ruby interpolation and
 # must stay literal (they are NOT placeholders the pipeline replaces).
 cask "seameet" do
-  version "6.1.4"
+  version "6.2.0"
 
   on_arm do
-    sha256 "4b230ecea9cd08bfe38a726775c64b9502947c4f6349df1968247215a177ac1c"
+    sha256 "76b7d2cc8dad3dde5115db9f2f7a973c42372a5b8890e42ee129334263c80138"
     url "https://github.com/seameet-ai/SeaMeet-Releases/releases/download/v#{version}/SeaMeet-macOS-Apple-Silicon-arm64-#{version}.dmg"
   end
   on_intel do
-    sha256 "a0e651c7df65f5afa99577c40b93f2d27f768b423a1cba7b7ea2050a800d0b24"
+    sha256 "d8ab92a402bf4db0be7ccce5d90dfa624a8a41289d302a26d9fbe9009e261154"
     url "https://github.com/seameet-ai/SeaMeet-Releases/releases/download/v#{version}/SeaMeet-macOS-Intel-x64-#{version}.dmg"
   end
 
